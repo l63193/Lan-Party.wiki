@@ -1,7 +1,6 @@
 **Associados a RU01 (Registo em Eventos)**
 
-• RS01.1: O sistema deve disponibilizar um formulário de inscrição recolhendo Nome, E-mail e Nickname.
-
+• RS01.1: O sistema deve disponibilizar um formulário de inscrição recolhendo Nome, E-mail e Nickname.            
 • RS01.2: O sistema deve processar pagamentos através de uma API externa (ex: Stripe/PayPal) e emitir um comprovativo digital com um Código QR.
 
 **Associados a RU02 (Escolha de Lugar)**
